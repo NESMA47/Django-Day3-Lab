@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card p-5 shadow-sm border-0 bg-white rounded-4">
+            <h1 class="display-5 fw-bold text-dark mb-4">About Us</h1>
+            <p class="fs-5 text-secondarylh-base">
+                We are Open Source track students at ITI. Developing modern web applications 
+            </p>
+          <img src="{% static 'images/home.jpeg' %}" alt="Home Page Image" class="img-fluid rounded-3 shadow-sm" style="max-width: 450px; height: auto;">
+
+        </div>
+    </div>
+</div>
+{% endblock %}
